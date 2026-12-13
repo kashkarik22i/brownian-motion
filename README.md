@@ -1,8 +1,3 @@
-# Scholz
-
-Scripts for estimating parameters for the Black-Scholes/Scholz model and
-generating Meta stock price samples.
-
 ## Current status
 
 - Daily log returns are prepared from Meta (`META`) daily closing prices.
